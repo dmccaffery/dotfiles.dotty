@@ -98,20 +98,19 @@
       "Read(~/.ssh)",
       "Read(~/.gnupg)",
       "Read(**/.env*)",
-
       "Edit(~/.aws)",
       "Edit(~/.azure)",
       "Edit(~/.config/gcloud)",
       "Edit(~/.ssh)",
       "Edit(~/.gnupg)",
       "Edit(**/.env*)",
-
       "Bash(fnox get *)",
       "Bash(fnox exec *)",
       "Bash(fnox export *)"
     ],
     "defaultMode": "auto"
   },
+  "model": "opus",
   "hooks": {
     "WorktreeCreate": [
       {
@@ -196,7 +195,8 @@
     "actions@bitwise": false,
     "golang@bitwise": false,
     "python@bitwise": false,
-    "workflow@bitwise": true
+    "workflow@bitwise": true,
+    "swift-lsp@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "bitwise": {
@@ -221,31 +221,23 @@
         "ghcr.io",
         "codeberg.org",
         "code.forgejo.org",
-
         "pypi.org",
         "files.pythonhosted.org",
-
         "formulae.brew.sh",
-
         "nodejs.org",
         "registry.npmjs.org",
-
         "proxy.golang.org",
         "sum.golang.org",
         "index.golang.org",
         "vuln.go.dev",
-
         "mise.jdx.dev",
-
+        "mise-versions.jdx.dev",
         "registry.terraform.io",
-
         "localhost",
         "127.0.0.1",
         "::1",
-
         "fonts.googleapis.com",
         "fonts.gstatic.com",
-
         "istio-release.storage.googleapis.com",
         "prometheus-community.github.io",
         "registry.istio.io",
@@ -253,7 +245,6 @@
         "grype.anchore.io",
         "toolbox-data.anchore.io",
         "*.sigstore.dev",
-
         "docker.io",
         "registry-1.docker.io",
         "auth.docker.io",
@@ -262,7 +253,7 @@
         "*.quay.io",
         "*.pkg.dev",
         "production.cloudflare.docker.com",
-
+        "cgr.dev",
         "*.s3.dualstack.eu-west-1.amazonaws.com",
         "*.s3.dualstack.eu-west-2.amazonaws.com",
         "public.ecr.aws",
@@ -276,7 +267,6 @@
       "allowMachLookup": [
         "com.apple.trustd",
         "com.apple.trustd.agent",
-
         "com.apple.mDNSResponder",
         "com.apple.dnssd",
         "com.apple.system.opendirectoryd.api",
@@ -300,7 +290,7 @@
         "~/Library/Caches",
         "~/Library/org.swift.swiftpm"
       ],
-      "denyRead": [
+      "denyWrite": [
         "~/.aws",
         "~/.azure",
         "~/.config/gcloud",
@@ -308,7 +298,7 @@
         "~/.gnupg",
         "**/.env*"
       ],
-      "denyWrite": [
+      "denyRead": [
         "~/.aws",
         "~/.azure",
         "~/.config/gcloud",
@@ -336,6 +326,21 @@
   },
   "feedbackSurveyRate": 0,
   "effortLevel": "high",
+  "modelSettings": {
+    "haiku": {
+      "effortLevel": "high"
+    },
+    "opus": {
+      "effortLevel": "high"
+    },
+    "fable": {
+      "effortLevel": "high"
+    },
+    "mythos": {
+      "effortLevel": "high"
+    }
+  },
+  "showClearContextOnPlanAccept": true,
   "autoUpdatesChannel": "stable",
   "plansDirectory": "./.claude/plans",
   "tui": "fullscreen",
@@ -343,6 +348,5 @@
   "theme": "custom:cyberdream",
   "editorMode": "vim",
   "remoteControlAtStartup": false,
-  "agentPushNotifEnabled": true,
-  "showClearContextOnPlanAccept": true
+  "agentPushNotifEnabled": true
 }
