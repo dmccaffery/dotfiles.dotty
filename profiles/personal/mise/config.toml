@@ -110,3 +110,6 @@ adopt = true
 "~/.zshenv" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.zshenv", mode = "symlink" }
 "~/Repos/dmccaffery/dotfiles.dotty/home" = { mode = "track" }
 "~/Repos/dmccaffery/dotfiles.dotty/profiles/personal/home" = { mode = "track" }
+# dotty: registered home tree
+"~/.config/rex/init.lua" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/rex/init.lua", mode = "symlink" }
+"~/.config/rex/themes" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/rex/themes", mode = "symlink" }

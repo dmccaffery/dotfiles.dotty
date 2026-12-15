@@ -10,6 +10,18 @@ export REPOS_DIR="${HOME}/Repos"
 # root — the default — or a directory name inside each repository. dotty git
 # worktree and the nvim session picker read this.
 export DOTTY_WORKTREES="/Users/deavon/.local/share/dotty/worktrees"
+
+# The backend `dotty session new` (sts) builds dev sessions with when run
+# outside both Rex and tmux; inside either, the one you are in wins.
+export DOTTY_MULTIPLEXER="rex"
+
+# The Rex app serves ~/Library/Application Support/rex/server.sock, but with
+# XDG_RUNTIME_DIR set (.zshenv) the rex CLI looks under it instead and starts
+# an empty server of its own. Point it at the app's server; Rex sets
+# REX_SERVER itself in its own terminals, so that value wins there.
+if [[ $OSTYPE == darwin* ]]; then
+  export REX_SERVER="${REX_SERVER:-unix://${HOME}/Library/Application%20Support/rex/server.sock}"
+fi
 export EDITOR=nvim
 
 # Relocate Codex's home under XDG config so its stow package lives at

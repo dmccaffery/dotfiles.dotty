@@ -19,7 +19,6 @@ apps = [
   "/System/Applications/Reminders.app",
   "/System/Applications/Notes.app",
   "/System/Applications/Music.app",
-  "/Applications/Ghostty.app",
   "/Applications/Claude.app",
   "/Applications/ChatGPT.app",
   "/System/Applications/System Settings.app",

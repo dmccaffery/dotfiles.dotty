@@ -4,6 +4,9 @@
 	"created_at": "2026-07-15T09:37:34.077003Z",
 	"reposDir": "~/Repos",
 	"repo": "dmccaffery/dotfiles.dotty",
+	"terminals": [
+		"rex"
+	],
 	"addons": [
 		"nvim",
 		"btop",
