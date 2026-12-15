@@ -130,11 +130,13 @@ rex.bind("shift+enter", "pane.send_key", { key = "ctrl+j" })
 -- label starts as `dotty session new`'s "<agent> · <directory>", plus a
 -- warning glyph when unsandboxed, until tab-labels.lua (below) renames it and
 -- keeps the glyph. Rex draws each program's own icon beside the label, so the
--- label carries none.
+-- label carries none. args go on every launch: grok's sandbox profile makes
+-- its trust store read-only, so a trust prompt answered inside the session is
+-- forgotten, while --trust records the folder before the sandbox starts.
 local agents = {
   { key = "c", bin = "claude", unsandboxed = { "--settings", '{"sandbox":{"enabled":false}}' } },
   { key = "x", bin = "codex", unsandboxed = { "--sandbox", "danger-full-access" } },
-  { key = "g", bin = "grok", unsandboxed = { "--sandbox", "off" } },
+  { key = "g", bin = "grok", args = { "--trust" }, unsandboxed = { "--sandbox", "off" } },
   { key = "o", bin = "opencode" },
   { key = "p", bin = "pi", unsandboxed = { "--no-sandbox" } },
   -- OpenClaude manages provider/subscription selection inside the session.
@@ -190,6 +192,9 @@ local function open_agent(agent, sandboxed)
   return function(ctx)
     local cwd = focused_cwd(ctx)
     local argv = { "/bin/sh", "-c", launcher, agent.bin }
+    for _, arg in ipairs(agent.args or {}) do
+      argv[#argv + 1] = arg
+    end
     local label = agent.bin
     if cwd then
       label = label .. " · " .. basename(cwd)
