@@ -59,7 +59,8 @@
 	"allowedSerials": [
 		"17741369",
 		"23899167",
-		"23899191"
+		"23899191",
+		"9082823"
 	],
 	"worktrees": "/Users/deavon/.local/share/dotty/worktrees",
 	"privateRepo": "dmccaffery/dotfiles.dotty.private"
