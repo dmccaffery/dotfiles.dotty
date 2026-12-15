@@ -1,16 +1,9 @@
 {
   "$schema": "https://pi.dev/schemas/settings.schema.json",
-  "extensions": [
-    "dotty/policy.ts"
-  ],
+  "extensions": ["dotty/policy.ts"],
   "theme": "cyberdream",
   "quietStartup": true,
   "enableInstallTelemetry": false,
-  "selfUpdateCommand": [
-    "mise",
-    "up",
-    "aqua:earendil-works/pi"
-  ],
-  "defaultProjectTrust": "ask",
-  "lastChangelogVersion": "1.5.2"
+  "selfUpdateCommand": ["mise", "up", "aqua:earendil-works/pi"],
+  "defaultProjectTrust": "ask"
 }
