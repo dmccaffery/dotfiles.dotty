@@ -105,7 +105,6 @@ adopt = true
 # dotty: registered home tree
 "~/.hushlogin" = { source = "~/.config/dotty/active-profile/home/.hushlogin", mode = "symlink" }
 "~/.local/bin/atem" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.local/bin/atem", mode = "symlink" }
-"~/.ssh/config" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.ssh/config", mode = "symlink" }
 "~/.terminfo" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.terminfo", mode = "symlink" }
 "~/.zshenv" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.zshenv", mode = "symlink" }
 "~/Repos/dmccaffery/dotfiles.dotty/home" = { mode = "track" }
@@ -113,3 +112,5 @@ adopt = true
 # dotty: registered home tree
 "~/.config/rex/init.lua" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/rex/init.lua", mode = "symlink" }
 "~/.config/rex/themes" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/rex/themes", mode = "symlink" }
+# dotty: registered home tree
+"~/.ssh/config" = { source = "~/.config/dotty/active-profile/home/.ssh/config", mode = "symlink" }
