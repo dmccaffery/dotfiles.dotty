@@ -1,7 +1,10 @@
 [submodule]
-recurse = true
+	recurse = false
+
+[fetch]
+	recurseSubmodules = on-demand
 
 [dotty.propose]
-browse = true
-copy = true
-auto-merge = comment
+	browse = true
+	copy = true
+	auto-merge = comment
