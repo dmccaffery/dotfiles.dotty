@@ -125,3 +125,5 @@ adopt = true
 "~/.config/rex/themes" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/rex/themes", mode = "symlink" }
 # dotty: registered home tree
 "~/.ssh/config" = { source = "~/.config/dotty/active-profile/home/.ssh/config", mode = "symlink" }
+# dotty: registered home tree
+"~/.config/rex/tab-labels.lua" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/rex/tab-labels.lua", mode = "symlink" }
