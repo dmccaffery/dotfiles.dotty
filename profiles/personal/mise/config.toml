@@ -110,6 +110,16 @@ adopt = true
 "~/Repos/dmccaffery/dotfiles.dotty/home" = { mode = "track" }
 "~/Repos/dmccaffery/dotfiles.dotty/profiles/personal/home" = { mode = "track" }
 # dotty: registered home tree
+"~/.config/pi/AGENTS.md" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/pi/AGENTS.md", mode = "symlink" }
+"~/.config/pi/dotty/policy.json" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/pi/dotty/policy.json", mode = "symlink" }
+"~/.config/pi/dotty/policy.ts" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/pi/dotty/policy.ts", mode = "symlink" }
+"~/.config/pi/extensions" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/pi/extensions", mode = "symlink" }
+"~/.config/pi/themes" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/pi/themes", mode = "symlink" }
+# dotty: registered home tree
+"~/.config/pi/dotty/sandbox.json" = { source = "~/.config/dotty/active-profile/home/.config/pi/dotty/sandbox.json", mode = "symlink" }
+# dotty: registered home tree
+"~/.config/pi/settings.json" = { source = "~/.config/dotty/active-profile/home/.config/pi/settings.json", mode = "symlink" }
+# dotty: registered home tree
 "~/.config/rex/init.lua" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/rex/init.lua", mode = "symlink" }
 "~/.config/rex/themes" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/rex/themes", mode = "symlink" }
 # dotty: registered home tree

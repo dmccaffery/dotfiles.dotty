@@ -20,7 +20,8 @@
 		"claude-code",
 		"codex",
 		"antigravity",
-		"grok"
+		"grok",
+		"pi"
 	],
 	"importPackages": false,
 	"lockfilePlatforms": [
