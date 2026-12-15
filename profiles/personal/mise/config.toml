@@ -68,6 +68,8 @@ adopt = true
 "mas:425264550" = "latest"
 "brew-cask:font-aptos" = "latest"
 "brew:openssl@3" = "latest"
+"brew-cask:google-chrome" = "latest"
+"brew:rsync" = "latest"
 
 [dotfiles]
 # dotty: registered home tree
@@ -95,7 +97,6 @@ adopt = true
 "~/.config/nvim" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/nvim", mode = "symlink" }
 "~/.config/oh-my-posh" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/oh-my-posh", mode = "symlink" }
 # dotty: registered home tree
-"~/.config/openclaude/settings.json" = { source = "~/.config/dotty/active-profile/home/.config/openclaude/settings.json", mode = "symlink" }
 "~/.config/tmux" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/tmux", mode = "symlink" }
 "~/.config/vivid" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/vivid", mode = "symlink" }
 "~/.config/yazi" = { source = "~/Repos/dmccaffery/dotfiles.dotty/home/.config/yazi", mode = "symlink" }
